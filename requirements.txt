@@ -1,0 +1,6 @@
+# AirClick Pics dependencies (Python 3.10 - 3.12)
+opencv-python==4.10.0.84
+mediapipe==0.10.14
+numpy==1.26.4
+elevenlabs>=2.0.0          # "You're captured!" male voice (ElevenLabs TTS)
+python-dotenv>=1.0.0       # loads ELEVENLABS_API_KEY from .env files
